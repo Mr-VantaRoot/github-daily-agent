@@ -2,7 +2,7 @@
 
 A scheduled maintenance scanner for seven selected repositories. It checks for basic project-health gaps, opens deduplicated GitHub issues when configured, and saves a Markdown report.
 
-## What it checks
+## What it checks:
 
 - A README is present.
 - A conventional tests directory or test-prefixed file is present.
